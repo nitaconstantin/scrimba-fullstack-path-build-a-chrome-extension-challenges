@@ -65,3 +65,35 @@ const btn = document.querySelector('button');
 btn.addEventListener('click', function(){
     console.log(`${data[0].player} has ${data[0].score} points`);
 })
+
+// Exercise 5
+// The generateSentence(desc, arr) takes two parameterer: a description and an array.
+// It should return a string based upon the description and array.
+
+// Example 1: if you pass in "largest countries",and ["China", "India", "USA"],
+// it should return the string: "The 3 largest countries are China, India, USA"
+
+// Example 2: If you pass in "best fruits" and ["Apples", "Bananas"], it should return:
+// "The 2 best fruits are Apples, Bananas"
+
+// Use both a for loop and a template string to solve the challenge
+const fruit = ['Apples', 'Bananas']
+const description = 'best fruit ';
+function generateSentence(desc, arr){
+    // let arrayString = JSON.stringify(arr);
+    let message = '';
+    let arrItems = '';
+    for(let i = 0; i < arr.length; i++){
+       if(i === arr.length - 1){
+        arrItems += arr[i];
+       }else{
+        arrItems += arr[i] + ', ';
+       }
+        
+       
+    }
+    message = `The ${arr.length} ${desc} are ${arrItems}`;
+    return message;
+}
+
+console.log(generateSentence(description, fruit));
