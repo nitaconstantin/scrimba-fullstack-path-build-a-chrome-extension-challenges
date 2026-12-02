@@ -45,3 +45,23 @@ showItems(myCourses);
 // localStorage.setItem('myFirstLocaleStorage', 'Hi, this is my first localeStorage');
 let getValue = localStorage.getItem('firstLocalStorage');
 console.log(getValue);
+
+// Exercise 4
+let data = [
+    {
+        player: "Jane",
+        score: 52
+    }, 
+    {
+        player: "Mark",
+        score: 41
+    }
+]
+
+// Fetch the button from the DOM, store it in a variable
+// Use addEventListener() to listen for button clicks
+// Log Jane's score when the button is clicked (via data)
+const btn = document.querySelector('button');
+btn.addEventListener('click', function(){
+    console.log(`${data[0].player} has ${data[0].score} points`);
+})
