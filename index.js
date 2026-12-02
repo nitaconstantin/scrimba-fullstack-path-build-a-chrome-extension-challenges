@@ -36,3 +36,12 @@ function showItems(items){
 }
 
 showItems(myCourses);
+
+// Exercise 3
+// Save a value to localStorage
+// Delete your code and refresh the page
+// Fetch your value from localStorage and log it out
+
+// localStorage.setItem('myFirstLocaleStorage', 'Hi, this is my first localeStorage');
+let getValue = localStorage.getItem('firstLocalStorage');
+console.log(getValue);
